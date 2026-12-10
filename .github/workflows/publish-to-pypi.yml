@@ -8,7 +8,7 @@ on:
 
 jobs:
   run-shell-command:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-small
     steps:
       - uses: actions/checkout@v2
       - name: Install dependencies
